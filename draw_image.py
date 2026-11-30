@@ -146,7 +146,7 @@ LAND_HOLES = [
 
 # --- locked story set: Sunday 29 November 2026 --------------------------------
 DATE_STR = "SUNDAY 29 NOVEMBER 2026"
-COUNTS_STR = "35 STORIES \u2022 6 REGIONS \u2022 15 FIELDS"
+COUNTS_STR = "35 STORIES \u2022 6 REGIONS \u2022 17 FIELDS"
 
 # (number, title, sub, region, certainty, scene, why-it-matters)
 HEROES = [
@@ -233,10 +233,10 @@ SUPPORTING = [
      "EUROPE", "CONFIRMED"),
     (33, "RIAL HITS RECORD LOW", "Near 3 million per dollar",
      "MIDDLE EAST", "REPORTED"),
-    (34, "INDIA TOPS GROWTH RANKING", "Highest growth, lowest inequality \u2014 EY",
-     "ASIA", "REPORTED"),
-    (35, "ALABAMA FALLS TO NO. 13", "After Auburn loss \u2014 AP Top 25",
+    (34, "ALASKA M7.4 QUAKE", "Tsunami sirens blare \u2014 no wave",
      "AMERICAS", "CONFIRMED"),
+    (35, "EBOLA DEATHS PASS 6,000", "Ministry data: 6,025 dead \u2014 AP/AFP",
+     "AFRICA", "REPORTED"),
 ]
 
 # (big figure, label) — all official/announced figures from 29 Nov
@@ -245,7 +245,7 @@ BIG_NUMBERS = [
     ("184", "PP+Vox seats"),
     ("54.3%", "Swiss Yes vote"),
     ("13.8M", "Ecuador voters"),
-    ("5.5h", "Shenzhou-23 return"),
+    ("7.4", "Alaska quake (USGS)"),
     ("40\u201334", "France v S. Africa"),
 ]
 
@@ -262,11 +262,12 @@ TIMELINE = [
 DATE_CHECK_IN = "IN (29 Nov): all 35 stories above (#1\u201335)."
 DATE_CHECK_OUT = ("OUT: 28 Nov \u2014 Victoria vote \u00b7 Macy's 100th \u00b7 LA quake "
                   "\u00b7 ITLOS 18\u20133 \u00b7 Black Friday $13.1bn \u00b7 30 Nov \u2014 Kim "
-                  "visit announced \u00b7 S\u00e1nchez quits as PSOE chief")
+                  "visit announced \u00b7 S\u00e1nchez quits as PSOE chief \u00b7 3rd Hormuz "
+                  "claim \u00b7 WHO Ebola Mon")
 
 SOURCES = ("Reuters \u00b7 AP \u00b7 AFP \u00b7 BBC \u00b7 Al Jazeera \u00b7 Xinhua \u00b7 CNN "
            "\u00b7 Le Monde \u00b7 The Times \u00b7 OPEC \u00b7 ISPR/Dawn \u00b7 CPCB "
-           "\u00b7 CNE Ecuador \u00b7 ICC \u00b7 Sportradar \u00b7 Sudan Times")
+           "\u00b7 CNE Ecuador \u00b7 ICC \u00b7 Sportradar \u00b7 Sudan Times \u00b7 USGS \u00b7 WHO/Kemenkes Kongo")
 
 # map pins for heroes + panels #1-11: (number, lon, lat, label, region,
 # label dx, label dy) — offsets spread the crowded Europe / Gulf labels
